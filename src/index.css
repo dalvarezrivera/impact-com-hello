@@ -1,0 +1,54 @@
+:root {
+  color-scheme: dark;
+  --bg: #0b1020;
+  --bg-2: #11173a;
+  --fg: #e7ecff;
+  --muted: #9aa6c7;
+  --accent: #7cf7c0;
+  --accent-2: #7aa2ff;
+  --card: rgba(255, 255, 255, 0.04);
+  --border: rgba(255, 255, 255, 0.08);
+
+  font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto,
+    Oxygen, Ubuntu, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--fg);
+  background: var(--bg);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+body {
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(122, 162, 255, 0.18), transparent 60%),
+    radial-gradient(900px 500px at 0% 100%, rgba(124, 247, 192, 0.12), transparent 60%),
+    var(--bg);
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px dotted rgba(124, 247, 192, 0.4);
+  transition: color 120ms ease, border-color 120ms ease;
+}
+
+a:hover {
+  color: #fff;
+  border-bottom-color: #fff;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
