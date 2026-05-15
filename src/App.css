@@ -30,69 +30,6 @@ h1 {
   color: transparent;
 }
 
-.lede {
-  font-size: 18px;
-  color: var(--muted);
-  max-width: 62ch;
-  margin: 0 0 28px;
-}
-
-.typed {
-  color: var(--fg);
-  font-weight: 600;
-  white-space: nowrap;
-}
-
-.caret {
-  display: inline-block;
-  width: 2px;
-  height: 1em;
-  background: var(--accent);
-  margin-left: 2px;
-  vertical-align: -2px;
-  animation: blink 1s steps(2, start) infinite;
-}
-
-@keyframes blink {
-  to {
-    visibility: hidden;
-  }
-}
-
-.card {
-  margin-top: 40px;
-  padding: 28px;
-  border-radius: 16px;
-  background: var(--card);
-  border: 1px solid var(--border);
-  backdrop-filter: blur(8px);
-}
-
-.card h2 {
-  margin: 0 0 18px;
-  font-size: 22px;
-  letter-spacing: -0.01em;
-}
-
-.reasons {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: grid;
-  gap: 18px;
-}
-
-.reasons h3 {
-  margin: 0 0 4px;
-  font-size: 16px;
-  color: var(--accent);
-}
-
-.reasons p {
-  margin: 0;
-  color: var(--muted);
-}
-
 footer {
   margin-top: 56px;
   padding-top: 18px;
