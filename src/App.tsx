@@ -2,8 +2,6 @@ import { useEffect, useMemo, useState } from 'react'
 import './App.css'
 
 const EMAIL = 'dalvarezrivera@uvic.ca'
-const CLI_REPO = 'https://github.com/dalvarezrivera/impact-com-cli'
-const SITE_REPO = 'https://github.com/dalvarezrivera/impact-com-hello'
 
 const REASONS = [
   {
@@ -76,15 +74,6 @@ export default function App() {
             <span className="caret" aria-hidden="true" />
           </span>
         </p>
-
-        <div className="cta-row">
-          <a className="cta primary" href={`mailto:${EMAIL}?subject=impact.com%20application`}>
-            Email me
-          </a>
-          <a className="cta" href={CLI_REPO} target="_blank" rel="noreferrer">
-            Java CLI bonus →
-          </a>
-        </div>
       </header>
 
       <section className="card">
@@ -97,40 +86,6 @@ export default function App() {
             </li>
           ))}
         </ul>
-      </section>
-
-      <section className="card">
-        <h2>The two bonus artifacts</h2>
-        <div className="grid">
-          <article className="bonus">
-            <header>
-              <span className="tag">Frontend</span>
-              <h3>This website</h3>
-            </header>
-            <p>
-              Built with Vite + React + TypeScript, deployed to GitHub Pages via
-              Actions. Sources:{' '}
-              <a href={SITE_REPO} target="_blank" rel="noreferrer">
-                {SITE_REPO.replace('https://', '')}
-              </a>
-              .
-            </p>
-          </article>
-          <article className="bonus">
-            <header>
-              <span className="tag">Java</span>
-              <h3>impact-com-cli</h3>
-            </header>
-            <p>
-              A tiny Maven + <a href="https://picocli.info" target="_blank" rel="noreferrer">picocli</a>{' '}
-              CLI that prints <code>impact.com</code>. Sources:{' '}
-              <a href={CLI_REPO} target="_blank" rel="noreferrer">
-                {CLI_REPO.replace('https://', '')}
-              </a>
-              .
-            </p>
-          </article>
-        </div>
       </section>
 
       <footer>
